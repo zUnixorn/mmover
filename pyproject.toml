@@ -1,0 +1,23 @@
+[project]
+name = "mmover"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Jonas Crull",email = "dev@jonascrull.de"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "numpy (>=2.3.5,<3.0.0)",
+    "pynput (>=1.8.1,<2.0.0)"
+]
+
+[project.scripts]
+mmover = "mmover:cli.main"
+
+[tool.poetry]
+packages = [{include = "mmover", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
